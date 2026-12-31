@@ -2,4 +2,4 @@ reviews:
   review_details: true
 knowledge_base:
   learnings:
-    scope: local
+    scope: global
